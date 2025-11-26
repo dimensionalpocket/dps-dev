@@ -1,0 +1,8 @@
+{
+  "name": "dps-auth-web",
+  "version": "1.0.0",
+  "description": "DPS Auth Web - Frontend application",
+  "scripts": {
+    "dev": "cd ../../dps-auth-web && bun dev"
+  }
+}

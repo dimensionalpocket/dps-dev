@@ -1,0 +1,19 @@
+{
+  "name": "@dimensionalpocket/dps-dev",
+  "version": "1.0.0",
+  "description": "DPS app orchestrator for local development",
+  "main": "index.js",
+  "scripts": {
+    "dev": "bun --filter '*' dev"
+  },
+  "workspaces": [
+    "dps-auth-api",
+    "dps-auth-web"
+  ],
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
